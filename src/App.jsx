@@ -9,6 +9,7 @@ const Home = lazy(() => import("./pages/Home"));
 const Sobre = lazy(() => import("./pages/Sobre"));
 const Contato = lazy(() => import("./pages/Contato"));
 const Usuarios = lazy(() => import("./pages/Usuarios"));
+const Login = lazy(() => import("./pages/Login"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 const App = () => {
@@ -23,6 +24,7 @@ const App = () => {
     <Route path="/sobre" element={<Sobre />} />
     <Route path="/contato" element={<Contato />} />
     <Route path="/usuarios/:id" element={<Usuarios />} />
+    <Route path="/login" element={<Login />} />
     <Route path="*" element={<NotFound />} />
   </Routes>
 </Suspense>
